@@ -12,7 +12,7 @@ This extension restores the *iconic red color to the subscribe button*, as well 
 ![A YouTube short by Zach King, where he and a woman are dressed as farmers. The Subscribe Button is returned to the better Red color.](https://github.com/DamienDavisNeff/RedSubscribeButton/blob/main/images/Screenshot3.jpg)
 
 ## Feature List 📃
-### Toggle & Edit Each Of These In The Popup Menu
+**Toggle & Edit Each Of These In The Popup Menu**
 * Returns the Red Subscribe Button
 * Returns Blue Join Button
 * Returns the Blue Like Button
