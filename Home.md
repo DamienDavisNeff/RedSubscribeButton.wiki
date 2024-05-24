@@ -4,9 +4,8 @@ This extension restores the *iconic red color to the subscribe button*, as well 
 
 ***
 ## Install Here ⏬
-[Get In The Chrome Webstore](https://chrome.google.com/webstore/detail/return-the-red-subscribe/jelocjcknmhfifcapebeibnolciholbl) *or* [manually install it](https://github.com/DamienDavisNeff/RedSubscribeButton/wiki/How-to-install-the-extension-manually)
-<br>
-[Firefox is no longer supported](https://github.com/DamienDavisNeff/RedSubscribeButton/issues/20)
+This extension is no longer being updated, and will slowly break, in the meantime [get In The Chrome Webstore](https://chrome.google.com/webstore/detail/return-the-red-subscribe/jelocjcknmhfifcapebeibnolciholbl), [manually install it](https://github.com/DamienDavisNeff/RedSubscribeButton/wiki/How-to-install-the-extension-manually),
+or get the old version for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/returntheredsubscribebutton/).
 
 ## Screenshots 📷
 ![MKBHD's YouTube Original, Retro Tech's watch page. The Subscribe button is returned to the better red color. The Join button is returned to it's blue color. The like button is returned to it's blue color, while keeping the new animation.](https://github.com/DamienDavisNeff/RedSubscribeButton/blob/main/images/Screenshot1.jpg)
@@ -27,4 +26,4 @@ To view most recent updates, click [here](https://github.com/DamienDavisNeff/Red
 To view the license, click [here](https://github.com/DamienDavisNeff/RedSubscribeButton/blob/main/LICENSE.md)
 
 ## Report Problems ☢️
-To report any problems, please report it [here](https://github.com/DamienDavisNeff/RedSubscribeButton/issues) and follow the [proper procedure](https://github.com/DamienDavisNeff/RedSubscribeButton/wiki/How-to-properly-report-bugs)
+To report any problems, please report it [here](https://github.com/DamienDavisNeff/RedSubscribeButton/issues) and follow the [proper procedure](https://github.com/DamienDavisNeff/RedSubscribeButton/wiki/How-to-properly-report-bugs), although they probably won't be addressed by me.
